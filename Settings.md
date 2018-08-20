@@ -1,4 +1,4 @@
-Gruppe Adler MinUI adds a lot of customizability through custom settings. These can be changed via your CBA Settings or with custom functions.  
+Gruppe Adler MinUI adds a lot of customizability through custom settings. These can be changed via your CBA Settings or the provided functions.  
 Disclaimer: _The CBA Settings will overwrite your custom setting, so if CBA is loaded just use those instead of fiddling around with scripts._
 
 ## Change settings via CBA
@@ -9,8 +9,20 @@ The CBA Settings can be found in your **ADOON OPTIONS** under **GRAD minui**:
 
 
 ## Change settings without CBA
-If you don't use CBA you are still able to customize GRAD minui, however it will be not as easy.  
+If you don't use CBA you are still able to customize GRAD minui, however it will be not as easy. Some scripting is required.😉  
+The whole thing works by adding variables to your profile, ergo the settings will be bound (like every other setting) to your Arma profile.  
 
+Now let's get started:  
+
+1. Open up the editor place a unit and play the scenario as is in Singleplayer.
+2. Hit ESC
+3. Copy the following code snippet into the text area called _Execute_: `["chat_enabled", true] call grad_minui_fnc_setSetting;`
+4. We pass two parameters to the function, which are exasperated by a comma 
+    - The name of the setting (in this case: `"chat_enabled"`) which is a _\<STRING>_ (=has to start and end with quotation marks) 
+    - The new value (in this case: `true`) which has - based on the setting - varying datatypes (Just use the same format as the default values in the table below)
+5. Modify the two parameters to your desire. A list of all settings can be found in the table below
+6. Hit _LOCAL EXEC_
+  
 |Setting|Description|Default Value|Data Type|Arma Default|
 |---|---|---|---|---|
 |`chat_enabled`|Show Chat|`false`|[Boolean](https://community.bistudio.com/wiki/Boolean)|`true`|
