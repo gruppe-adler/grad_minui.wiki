@@ -13,7 +13,6 @@ If you don't use CBA you are still able to customize GRAD minui, however it will
 The whole thing works by adding variables to your profile, ergo the settings will be bound (like every other setting) to your Arma profile.  
 
 Now let's get started:  
-
 1. Open up the editor place a unit and play the scenario as is in Singleplayer.
 2. Hit ESC
 3. Copy the following code snippet into the text area called _Execute_: `["chat_enabled", true] call grad_minui_fnc_setSetting;`
