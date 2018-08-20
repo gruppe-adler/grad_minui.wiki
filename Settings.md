@@ -8,7 +8,8 @@ The CBA Settings can be found in your **ADOON OPTIONS** under **GRAD minui**:
 | --- | --- |
 
 
-## Change settings via functions
+## Change settings without CBA
+If you don't use CBA you are still able to customize GRAD minui, however it will be not as easy.
 |Setting|Description|Default Value|Data Type|Arma Default|
 |---|---|---|---|---|
 |`chat_enabled`|Show Chat|`false`|[Boolean](https://community.bistudio.com/wiki/Boolean)|`true`|
