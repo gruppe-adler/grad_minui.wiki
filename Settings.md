@@ -14,7 +14,7 @@ The whole thing works by adding variables to your profile, ergo the settings wil
 
 Now let's get started:  
 1. Open up the editor place a unit and play the scenario as is in Singleplayer.
-2. Hit ESC
+2. Hit ESC. We'll need the _Debug Console_
 3. Copy the following code snippet into the text area called _Execute_: `["chat_enabled", true] call grad_minui_fnc_setSetting;`
 4. We pass two parameters to the function, which are separated by a comma 
     - The name of the setting (in this case: `"chat_enabled"`) which is a _\<STRING>_ (=has to start and end with quotation marks) 
