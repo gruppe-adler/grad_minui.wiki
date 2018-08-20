@@ -1,5 +1,8 @@
 Gruppe Adler MinUI adds a lot of customizability through custom settings. These can be changed via your CBA Settings or the provided functions.  
-Disclaimer: _The CBA Settings will overwrite your custom setting, so if CBA is loaded just use those instead of fiddling around with scripts._
+  
+**You may need to restart your game to apply some of the settings.**  
+  
+_Disclaimer: The CBA Settings will overwrite your custom setting, so if CBA is loaded just use those instead of fiddling around with scripts._
 
 ## Change settings via CBA
 The CBA Settings can be found in your **ADOON OPTIONS** under **GRAD minui**: 
@@ -15,13 +18,17 @@ The whole thing works by adding variables to your profile, ergo the settings wil
 Now let's get started:  
 1. Open up the editor place a unit and play the scenario as is in Singleplayer.
 2. Hit ESC. We'll need the _Debug Console_
-3. Copy the following code snippet into the text area called _Execute_: `["chat_enabled", true] call grad_minui_fnc_setSetting;`
+3. Copy the following code snippet into the text area called _Execute_ (1): `["chat_enabled", true] call grad_minui_fnc_setSetting;`
 4. We pass two parameters to the function, which are separated by a comma 
     - The name of the setting (in this case: `"chat_enabled"`) which is a _\<STRING>_ (=has to start and end with quotation marks) 
     - The new value (in this case: `true`) which has - based on the setting - varying datatypes (Just use the same format as the default values in the table below)
 5. Modify the two parameters to your desire. A list of all settings can be found in the table below
-6. Hit _LOCAL EXEC_
-![](https://i.imgur.com/5JwwuLl.png)
+6. Hit _LOCAL EXEC_ (2)
+7. To check whether everything worked you can copy `["chat_enabled"] call grad_minui_fnc_setting` (with the correct setting name of course) into one of the _Watch_ fields (3). If the value you tried to apply appears in the line below (4), everything worked correctly.  
+8. To reset a setting to it's default value just call the _setSetting_ function without a value parameter:  
+`["chat_enabled"] call grad_minui_fnc_setSetting;`  
+  
+![](https://i.imgur.com/W7hKmE1.png)
   
 |Setting|Description|Default Value|Data Type|Arma Default|
 |---|---|---|---|---|
