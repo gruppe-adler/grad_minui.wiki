@@ -22,6 +22,7 @@ Now let's get started:
     - The new value (in this case: `true`) which has - based on the setting - varying datatypes (Just use the same format as the default values in the table below)
 5. Modify the two parameters to your desire. A list of all settings can be found in the table below
 6. Hit _LOCAL EXEC_
+![](https://i.imgur.com/5JwwuLl.png)
   
 |Setting|Description|Default Value|Data Type|Arma Default|
 |---|---|---|---|---|
