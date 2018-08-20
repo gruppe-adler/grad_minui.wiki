@@ -17,7 +17,7 @@ Now let's get started:
 1. Open up the editor place a unit and play the scenario as is in Singleplayer.
 2. Hit ESC
 3. Copy the following code snippet into the text area called _Execute_: `["chat_enabled", true] call grad_minui_fnc_setSetting;`
-4. We pass two parameters to the function, which are exasperated by a comma 
+4. We pass two parameters to the function, which are separated by a comma 
     - The name of the setting (in this case: `"chat_enabled"`) which is a _\<STRING>_ (=has to start and end with quotation marks) 
     - The new value (in this case: `true`) which has - based on the setting - varying datatypes (Just use the same format as the default values in the table below)
 5. Modify the two parameters to your desire. A list of all settings can be found in the table below
