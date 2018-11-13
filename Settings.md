@@ -19,11 +19,11 @@ _Disclaimer: The CBA Settings will overwrite your custom setting, so if CBA is l
 |`commandbar_enabled`|Show Vanilla Command Bar|`false`|[Boolean](https://community.bistudio.com/wiki/Boolean)|`true`|
 |`defaultactionicon_size`|DefaultAction-Icon Size|`0`|[Number](https://community.bistudio.com/wiki/Number)|`0.8`|
 |`stanceindicator_enabled`|Show Vanilla Stance indicator|`false`|[Boolean](https://community.bistudio.com/wiki/Boolean)|`true`|
-|`weaponinfo_showongetin`|Show when getting into Vehicle|`true`|[Boolean](https://community.bistudio.com/wiki/Boolean)||
-|`weaponinfo_showongetout`|Show when getting out of Vehicle|`true`|[Boolean](https://community.bistudio.com/wiki/Boolean)||
-|`weaponinfo_duration`|Duration|`2`|[Number](https://community.bistudio.com/wiki/Number)||
-|`weaponinfo_fadeoutduration`|Fadeout Duration|`1`|[Number](https://community.bistudio.com/wiki/Number)||
-|`weaponinfo_color`|WeaponInfo Color|`[0.85,0.85,0.85,1]`|[Color](https://community.bistudio.com/wiki/Color)||
+|`weaponinfo_showongetin`|Show when getting into Vehicle|`true`|[Boolean](https://community.bistudio.com/wiki/Boolean)|not applicable|
+|`weaponinfo_showongetout`|Show when getting out of Vehicle|`true`|[Boolean](https://community.bistudio.com/wiki/Boolean)|not applicable|
+|`weaponinfo_duration`|Duration|`2`|[Number](https://community.bistudio.com/wiki/Number)|not applicable|
+|`weaponinfo_fadeoutduration`|Fadeout Duration|`1`|[Number](https://community.bistudio.com/wiki/Number)|not applicable|
+|`weaponinfo_color`|WeaponInfo Color|`[0.85,0.85,0.85,1]`|[Color](https://community.bistudio.com/wiki/Color)|not applicable|
 
 
 # Change settings via CBA
