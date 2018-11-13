@@ -43,7 +43,7 @@ Now let's get started:
 3. Copy the following code snippet into the text area called _Execute_ (1): `["chat_enabled", true] call grad_minui_fnc_setSetting;`
 4. We pass two parameters to the function, which are separated by a comma 
     - The name of the setting (in this case: `"chat_enabled"`) which is a _\<STRING>_ (=has to start and end with quotation marks) 
-    - The new value (in this case: `true`) which has - based on the setting - varying datatypes (Just use the same format as the default values in the table below)
+    - The new value (in this case: `true`) which has - based on the setting - varying datatypes (Just use the same format as the default values in the table above)
 5. Modify the two parameters to your desire. A list of all settings can be found in [the table above](#list-of-settings)
 6. Hit _LOCAL EXEC_ (2)
 7. To check whether everything worked you can copy `["chat_enabled"] call grad_minui_fnc_setting` (with the correct setting name of course) into one of the _Watch_ fields (3). If the value you tried to apply appears in the line below (4), everything worked correctly.  
