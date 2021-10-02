@@ -29,7 +29,7 @@ _Disclaimer: The CBA Settings will overwrite your custom setting, so if CBA is l
 # Change settings via CBA
 The CBA Settings can be found in your **ADOON OPTIONS** under **GRAD Minimalist UI**: 
 
-| [![](https://i.imgur.com/fNLqUp1.png)](https://i.imgur.com/fNLqUp1.png)  | [![](https://i.imgur.com/hhaUzen.png)](https://i.imgur.com/hhaUzen.png) |
+| [![](https://i.imgur.com/prAn1Wg.png)](https://i.imgur.com/prAn1Wg.png)  | [![](https://i.imgur.com/TqxV3Ao.png)](https://i.imgur.com/TqxV3Ao.png) |
 | --- | --- |
 
 
