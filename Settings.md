@@ -5,7 +5,7 @@
 4. [Change settings without CBA](#change-settings-without-cba)    
 ***
 # Introduction
-Gruppe Adler MinUI adds a lot of customizability through custom settings. These can be changed via your CBA Settings or the provided functions.  
+Gruppe Adler Minimalist UI adds a lot of customizability through custom settings. These can be changed via your CBA Settings or the provided functions.  
   
 **You may need to restart your game to apply some of the settings.**  
   
@@ -27,14 +27,14 @@ _Disclaimer: The CBA Settings will overwrite your custom setting, so if CBA is l
 
 
 # Change settings via CBA
-The CBA Settings can be found in your **ADOON OPTIONS** under **GRAD minui**: 
+The CBA Settings can be found in your **ADOON OPTIONS** under **GRAD Minimalist UI**: 
 
 | [![](https://i.imgur.com/fNLqUp1.png)](https://i.imgur.com/fNLqUp1.png)  | [![](https://i.imgur.com/hhaUzen.png)](https://i.imgur.com/hhaUzen.png) |
 | --- | --- |
 
 
 ## Change settings without CBA
-If you don't use CBA you are still able to customize GRAD minui, however it will be not as easy. Some scripting is required.😉  
+If you don't use CBA you are still able to customize Gruppe Adler Minimalist UI, however it will be not as easy. Some scripting is required.😉  
 The whole thing works by adding variables to your profile, ergo the settings will be bound (like every other setting) to your Arma profile.  
 
 Now let's get started:  
